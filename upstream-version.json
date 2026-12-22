@@ -1,8 +1,8 @@
 {
   "upstream": "openai/codex",
   "upstreamUrl": "https://github.com/openai/codex",
-  "lastSyncedCommit": "e966c45a168c2f849f4341edd1a5fde1fe09f99d",
+  "lastSyncedCommit": "acf9ff28142316165befbe97536e1493bc263056",
   "lastSyncedTag": "rust-v0.179.0",
-  "lastSyncedAt": "2026-12-22T13:10:25Z",
+  "lastSyncedAt": "2026-12-22T22:37:15Z",
   "autoSyncIntervalHours": 6
 }
